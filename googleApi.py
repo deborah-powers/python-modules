@@ -7,7 +7,7 @@ from google_auth_oauthlib.flow import InstalledAppFlow
 from googleapiclient.discovery import build
 from google.auth.exceptions import RefreshError
 
-def setService (appli, scopes):
+def setService (appli, scopes, version='v3'):
 	""" appli = drive ou calendar
 	scopes est une liste d'url de googleapis
 	"""
@@ -28,6 +28,6 @@ def setService (appli, scopes):
 			with open (fileToken, 'w') as token: token.write (creds.to_json())
 		except RefreshError: print ('impossible de récupérer les authentifications')
 	# récupérer le service
-	service = build (appli, 'v3', credentials=creds, client_options={ 'quota_project_id': appli + '-deborah' })
+	service = build (appli, version, credentials=creds, client_options={ 'quota_project_id': appli + '-deborah' })
 	return service
 

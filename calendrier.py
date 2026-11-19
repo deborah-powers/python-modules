@@ -3,7 +3,6 @@
 from __future__ import print_function
 from datetime import datetime
 from sys import argv
-from googleapiclient.errors import HttpError
 from googleApi import setService
 import textFct
 from eventCls import DatePerso, Event
@@ -316,7 +315,7 @@ def showColors():
 evtList = eventList()
 
 scopes =[ 'https://www.googleapis.com/auth/calendar.readonly' ]
-service = setService ('calendar', scopes)
+service = setService ('calendar', scopes, 'v3')
 
 if __name__ != '__main__': pass
 elif len (argv) <2: print (help)
