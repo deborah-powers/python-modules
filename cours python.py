@@ -1,6 +1,22 @@
 #!/usr/bin/python3.6
 # -*- coding: utf-8 -*-
 
+# afficher un fichier html
+# https://docs.python.org/3/library/webbrowser.html
+import webbrowser
+fileHtml = 'file:///C:/Users/LENOVO/Desktop/perso/poids recent.svg'	# chemin adapté au lecteur de fichier
+
+fileToRead = webbrowser.open (fileHtml)	# lecteur par défaut, sublime text chez moi
+
+pathFirefox = 'C:\\Users\\LENOVO\\Desktop\\Firefox Developer Edition.exe'
+pathChrome = 'C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe'
+
+webbrowser.register ('firefox', None, webbrowser.BackgroundBrowser ('C:\\path\\to\\Firefox Developer Edition.exe'))
+webbrowser.register ('chrome', None, webbrowser.BackgroundBrowser ('C:\\path\\to\\chrome.exe'))
+controller = webbrowser.get (using='chrome')
+
+fileToRead = controller.open (fileHtml)
+
 def showArgs (argPositionnalA, argPositionnalB, argDefault=10):
 	messageRed = 'bonjour {}, voici {}. vous allez séjourner {} jours ensemble.'
 	print (messageRed.format (argPositionnalA, argPositionnalB, argDefault))
