@@ -26,7 +26,7 @@ les valeurs de tag
 	repas:		"	"	repas
 """ % __file__
 
-dateStart = DatePerso (2026, 11, 7)
+dateStart = DatePerso (2026, 11, 28)
 dateEnd = DatePerso.today()
 dateEndStr = dateEnd.toStrDay()
 """
