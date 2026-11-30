@@ -29,6 +29,5 @@ def setService (appli, api, scopes, version='v3'):
 		except RefreshError: print ('impossible de récupérer les authentifications')
 	# récupérer le service
 	service = build (api, version, credentials=creds, static_discovery=False, client_options={ 'quota_project_id': appli + '-deborah' })
-	print (service.__dir__())
 	return service
 
