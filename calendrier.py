@@ -315,7 +315,7 @@ def showColors():
 evtList = eventList()
 
 scopes =[ 'https://www.googleapis.com/auth/calendar.readonly' ]
-service = setService ('calendar', scopes, 'v3')
+service = setService ('calendrier', 'calendar', scopes, 'v3')
 
 if __name__ != '__main__': pass
 elif len (argv) <2: print (help)
