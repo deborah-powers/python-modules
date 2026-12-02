@@ -5,7 +5,6 @@
 # https://docs.python.org/3/library/webbrowser.html
 import webbrowser
 fileHtml = 'file:///C:/Users/LENOVO/Desktop/perso/poids recent.svg'	# chemin adapté au lecteur de fichier
-
 fileToRead = webbrowser.open (fileHtml)	# lecteur par défaut, sublime text chez moi
 
 pathFirefox = 'C:\\Users\\LENOVO\\Desktop\\Firefox Developer Edition.exe'
