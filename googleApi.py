@@ -11,8 +11,8 @@ def setService (appli, api, scopes, version='v3'):
 	""" appli = drive ou calendar
 	scopes est une liste d'url de googleapis
 	"""
-	fileToken = 'token-' + appli + '.json'
-	fileCreds = 'credentials-' + appli + '.json'
+	fileToken = appli +' token.json'
+	fileCreds = appli +' credentials.json'
 	creds = None
 	if not exists (fileCreds) and not exists (fileToken):
 		print ("impossible de récupérer les authentifications, aucun fichier d'authentification n'existe")
